@@ -1,2 +1,2 @@
 -- A placeholder for SQL script with database schema
--- Version 01.02
+-- Version 01.03
