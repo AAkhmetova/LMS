@@ -1,3 +1,4 @@
 -- A placeholder for SQL script with database schema
--- Version 01.03
 -- Version 01.04
+-- Pavlov Vitlay
+-- Kodochigov Sergei
