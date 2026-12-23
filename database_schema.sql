@@ -1,0 +1,1 @@
+-- A placeholder for SQL script with database schema
