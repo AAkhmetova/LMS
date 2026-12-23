@@ -1,2 +1,3 @@
 -- A placeholder for SQL script with database schema
 -- Version 01.03
+-- Pavlov Vitlay
